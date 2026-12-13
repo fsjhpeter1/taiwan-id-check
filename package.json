@@ -1,7 +1,7 @@
 {
   "name": "taiwan-id-check",
-  "version": "0.1.0",
-  "description": "Validate Taiwan national ID numbers (checksum, gender digit, county letter).",
+  "version": "0.2.0",
+  "description": "Validate Taiwan national ID and new resident certificate numbers (checksum, gender digit, county letter), with batch checks and Chinese error reasons.",
   "type": "module",
   "main": "src/index.js",
   "exports": {
