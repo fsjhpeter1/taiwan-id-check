@@ -1,0 +1,19 @@
+{
+  "name": "taiwan-id-check",
+  "version": "0.1.0",
+  "description": "Validate Taiwan national ID numbers (checksum, gender digit, county letter).",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "keywords": [
+    "taiwan",
+    "national-id",
+    "validation"
+  ]
+}
